@@ -1,0 +1,25 @@
+{
+  "api_domain": "https://raw.githubusercontent.com/Vulcan-dev-25/configs/main/apps/api_test.json?",
+  "env": "pre",
+  "rs_domain": "https://rs.static607zgn.com/pre/",
+  "texts": {
+    "50836c832f96": "Đã có bản cập nhật mới với nhiều cải tiến. Bạn có muốn cập nhật ngay?",
+    "50836d832f96": "Cập nhật ngay",
+    "50836e832f96": "Đã có bản cập nhật mới. Vui lòng cập nhật để tiếp tục sử dụng.",
+    "50836f832f96": "Cập nhật mới",
+    "508370832f96": "Thử lại",
+    "508371832f96": "Không thể kết nối đến server. Thử lại?",
+    "508372832f96": "Lỗi Internet",
+    "508373832f96": "Loading...",
+    "50837a832f96": "Để sau",
+    "50837b832f96": "Cập nhật",
+    "658534e9dc28": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: khởi động lại ứng dụng để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "658535e9dc28": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: tắt ứng dụng — mở lại để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "658536e9dc28": "Không mở được cửa hàng ứng dụng. Vui lòng thử lại.",
+    "658537e9dc28": "Cập nhật thành công",
+    "658538e9dc28": "Cancel",
+    "658539e9dc28": "Ready",
+    "65853ae9dc28": "Không khởi động lại được (code={code}).",
+    "65853be9dc28": "OK"
+  }
+}

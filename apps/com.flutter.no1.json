@@ -1,0 +1,25 @@
+{
+  "api_domain": "https://raw.githubusercontent.com/Vulcan-dev-25/configs/main/apps/api_test.json?",
+  "env": "staging",
+  "rs_domain": "https://common-s88.sandboxg1.win/",
+  "texts": {
+    "59630e8334ab": "Loading...",
+    "59630f8334ab": "Lỗi Internet",
+    "5963108334ab": "Không thể kết nối đến server. Thử lại?",
+    "5963118334ab": "Thử lại",
+    "5963128334ab": "Cập nhật mới",
+    "5963138334ab": "Đã có bản cập nhật mới. Vui lòng cập nhật để tiếp tục sử dụng.",
+    "5963148334ab": "Cập nhật ngay",
+    "5963158334ab": "Đã có bản cập nhật mới với nhiều cải tiến. Bạn có muốn cập nhật ngay?",
+    "5963168334ab": "Cập nhật",
+    "5963178334ab": "Để sau",
+    "8f449bf2802a": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: tắt ứng dụng — mở lại để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "8f449cf2802a": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: khởi động lại ứng dụng để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "8f449df2802a": "Cập nhật thành công",
+    "8f449ef2802a": "Không mở được cửa hàng ứng dụng. Vui lòng thử lại.",
+    "8f449ff2802a": "Ready",
+    "8f44a0f2802a": "Cancel",
+    "8f44a1f2802a": "OK",
+    "8f44a2f2802a": "Không khởi động lại được (code={code})."
+  }
+}
