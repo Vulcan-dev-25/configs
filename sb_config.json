@@ -3,7 +3,7 @@
  "sport_domain": "https://gmwbui.sb21.net/api/v1",
  "video_domain": "https://iuvtr.sb21.net",
  "virtual_video_domain": "https://vstrmt.sb21.online",
- "url_hs": "https://api.agenate.com/gt-stats-be",
+ "url_hs": "https://api.bakogai.com/gt-stats-be",
  "league_alias_v2_url": "https://raw.githubusercontent.com/Vulcan-dev-25/configs/main/league_alias_v2.json",
  "league_alias_v2_version": 4,
  "team_alias_url": "https://raw.githubusercontent.com/Vulcan-dev-25/configs/main/team_alias.json",
