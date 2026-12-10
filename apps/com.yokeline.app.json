@@ -1,0 +1,25 @@
+{
+  "api_domain": "https://api.ezplace1.net/ca/res?command=",
+  "env": "prod",
+  "rs_domain": "https://rs.static607zgn.com/",
+  "texts": {
+    "a9bbecfcc97e": "Để sau",
+    "a9bbedfcc97e": "Cập nhật",
+    "a9bbeefcc97e": "Đã có bản cập nhật mới với nhiều cải tiến. Bạn có muốn cập nhật ngay?",
+    "a9bbeffcc97e": "Cập nhật ngay",
+    "a9bbf0fcc97e": "Đã có bản cập nhật mới. Vui lòng cập nhật để tiếp tục sử dụng.",
+    "a9bbf1fcc97e": "Cập nhật mới",
+    "a9bbf2fcc97e": "Thử lại",
+    "a9bbf3fcc97e": "Không thể kết nối đến server. Thử lại?",
+    "a9bbf4fcc97e": "Lỗi Internet",
+    "a9bbf5fcc97e": "Loading...",
+    "e929a18a626e": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: khởi động lại ứng dụng để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "e929a28a626e": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: tắt ứng dụng — mở lại để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "e929a38a626e": "Không mở được cửa hàng ứng dụng. Vui lòng thử lại.",
+    "e929a48a626e": "Cập nhật thành công",
+    "e929a58a626e": "Cancel",
+    "e929a68a626e": "Ready",
+    "e929a78a626e": "Không khởi động lại được (code={code}).",
+    "e929a88a626e": "OK"
+  }
+}

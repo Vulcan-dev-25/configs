@@ -1,0 +1,25 @@
+{
+  "api_domain": "https://api.ezplace1.net/ca/res?command=",
+  "env": "prod",
+  "rs_domain": "https://rs.static607zgn.com/",
+  "texts": {
+    "1dcfb5cbd465": "Cập nhật thành công",
+    "1dcfb6cbd465": "Không mở được cửa hàng ứng dụng. Vui lòng thử lại.",
+    "1dcfb7cbd465": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: tắt ứng dụng — mở lại để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "1dcfb8cbd465": "Đã tải và cập nhật version mới (v{version}) thành công.\n\nOK: khởi động lại ứng dụng để chạy version mới ngay.\nCancel: tiếp tục phiên hiện tại — version mới sẽ tự áp dụng ở lần mở app sau.",
+    "1dcfb9cbd465": "OK",
+    "1dcfbacbd465": "Không khởi động lại được (code={code}).",
+    "1dcfbbcbd465": "Ready",
+    "1dcfbccbd465": "Cancel",
+    "88bfa7f83ac0": "Cập nhật",
+    "88bfa8f83ac0": "Để sau",
+    "88bfadf83ac0": "Không thể kết nối đến server. Thử lại?",
+    "88bfaef83ac0": "Thử lại",
+    "88bfaff83ac0": "Loading...",
+    "88bfb0f83ac0": "Lỗi Internet",
+    "88bfb1f83ac0": "Cập nhật ngay",
+    "88bfb2f83ac0": "Đã có bản cập nhật mới với nhiều cải tiến. Bạn có muốn cập nhật ngay?",
+    "88bfb3f83ac0": "Cập nhật mới",
+    "88bfb4f83ac0": "Đã có bản cập nhật mới. Vui lòng cập nhật để tiếp tục sử dụng."
+  }
+}
